@@ -2,46 +2,51 @@ In the process of being adapted from [DCRMR the book post processing](https://gi
 
 # Preparation
 
-Save a copy of _composed.docx, renaming it, e.g., "ORC edition 2022_2_0_0.docx". (It doesn’t matter what you name it; the goal is to have an unmodified copy in case you need it because something when sideways during post-processing.)
+Save a copy of _composed.docx, renaming it, e.g., "ORC edition 2022_2_0_0.docx". (It doesn’t matter what you name it; the goal is to have an unmodified copy in case you need it because something went sideways during post-processing.)
+
+Select all (ctl+a) and change font to Noto Sans.
 
 Modify the following styles in Word:
 
-    Title
+    Title [adjusted--but do we need this?]
         Format
             Font
-                Font style: Regular
+                Font: Noto Sans
                 Size: 26
-                Font color: dark blue [Text 2; in blue column 1, 2nd from bottom]
+                Font color: --> More colors --> Sliders (2nd icon) --> RGB sliders: 4F6D9D
             Paragraph
                 Alignment: Left
                 Default level: Body text
                 Indentation: Left 0”; Right 0”
-                Spacing: Before 0 pt; After 15 pt
+                Spacing: Before 0 pt; After 12 pt
                 Line spacing: 0
                 Don’t add space between paragraphs of the same style
-    Heading 1
+    Heading 1 [adjusted]
         Format
             Font
-                Font style: Regular
+                Font: Noto Sans
                 Size: 26
-                Font color: Font color: dark blue [Text 2; in blue column 1, 2nd from bottom]
+                Font color --> More colors --> Sliders (2nd icon) --> RGB sliders: 4F6D9D
             Paragraph
                 Alignment: Left
                 Outline Level: Level 1
                 Indentation: Left 0”; Right 0”
-                Spacing: Before 0 pt; After 15 pt
+                Spacing: Before 0 pt; After 12 pt
                 Line spacing: single
                 Don’t add space between paragraphs of the same style
-            Border
-                Custom
-                    On the diagram, select the horizontal line that’s at the bottom border
-    Hyperlink
+    Heading 2 & 3: change Heading 3 first, then check the prefatory material for any Heading 2 text and change to Heading 3 [added]
         Format
             Font
-            Cambria (Body)
-            Font style: Regular
-            Size: 12
-        Note: The Hyperlink Style needs to be edited to match the default Body Text; this selection is based on the defaults in my version of Word. Later all of the hyperlinks are removed, and that way the text that used to be a hyperlink will match the rest of the text in font selection, style, and size.
+                Font: Noto Sans
+                Size: 16
+                Font color --> More colors --> Sliders (2nd icon) --> RGB sliders: 4F6D9D
+            Paragraph
+                Alignment: Left
+                Outline Level: Level 1
+                Indentation: Left 0”; Right 0”
+                Spacing: Before 0 pt; After 12 pt
+                Line spacing: single
+                Don’t add space between paragraphs of the same style
 
 # Title and cover
 
@@ -68,23 +73,39 @@ Decrease header font size to 9.
 
 Select the "different first page" option so that the header only appears from p. 2 on.
 
+# Prefatory material [added] 
+
+Put Vision and Scope pages on the same page.
+
 # Delete
 
 Can use global find/replace:
 {: .no_toc }
 {: .no_toc .text-delta }
 TOC {:toc}
-{:target="_blank"}
+{:target="_blank"} [yes, we have these]
 layout: single type: docs title:
 sidebar: nav: "docs" ---
 
-Permalinks following page titles. NOTE: you can't use a global delete because the URL varies by page; however, you can search for “permalink” to find them.
+Manual delete:
 
-"Contents:" at the top of each element. NOTE: do not use a global delete for "Contents:" -- it is wanted on Chapter pages and in some Examples. In Appendix K, retain "DCRM Contents" and re-enter the DCRM content list.
+Permalinks. NOTE: you can't use a global delete because the URL varies by page; however, you can search for “permalink” to find them. [adjusted]
 
-Delete hyperlinks -- select all text (ctrl+A) then hit Ctrl+Shift+F9
+"Contents:" under each element and "Return to Contents" (leave blank line). [adjusted]
 
-# Tables
+Contents list on About page. [added]
+
+Delete hyperlinks -- select all text (ctrl+A) then hit Ctrl+Shift+F9 [do we need?--so far all hyperlinks are external and should be kept]
+
+# Examples [added]
+
+Highlight example text. 
+      Font: Noto Serif
+      Borders and Shading 
+           Setting: None 
+           Shading --> Fill: ffd1d1
+
+# Tables [do we need?]
 
 i.01.6 - Bold table headers; you may have to adjust the width of the Abbreviation column
 
@@ -102,7 +123,7 @@ Appendix K - bold heading rows. Add borders to edge of table and between rows.
 
 Reformatting the style allows the navigation bar and table of contents to work correctly.
 
-Reformat Element headers to Style "Heading 1".
+Add headers to each chapter and element page; format with Style "Heading 1". [adjusted]
 
 NOTE: make sure each chapter and element page has a header. One way to find relevant pages is to search for "Element information" (this will get you to the top of the element pages) and "Contents:" (this will get you to the chapter pages, although you'll need to scroll up). However, you will need to manually skim the Preface, Introduction, General rules, Appendices, Glossary, Changelog and the pages under construction (Chapter 4, 4.21, 5.1, Chapter 7, 7.21).
 
