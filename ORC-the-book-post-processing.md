@@ -2,9 +2,9 @@ In the process of being adapted from [DCRMR the book post processing](https://gi
 
 # Preparation
 
-Save a copy of _composed.docx, renaming it, e.g., "ORC edition 2022_2_0_0.docx". (It doesn’t matter what you name it; the goal is to have an unmodified copy in case you need it because something went sideways during post-processing.)
+Save a copy of _composed.docx, renaming it, e.g., "ORC edition 2022_2_0_0.docx". (It doesn’t matter what you name it; the goal is to have an unmodified copy in case you need it because something went sideways during post-processing.) [keep]
 
-Select all (ctl+a) and change font to Noto Sans.
+Select all (ctl+a) and change font to Noto Sans. [added]
 
 Modify the following styles in Word:
 
@@ -56,20 +56,20 @@ Add title, "Open Rules for Cataloging", before the cover. Format Style as Title.
 
 You may need to shrink the cover so that it fits on the same page as the title.
 
-# Header
+# Footer [adjusted]
 
-Create a header for the document.
+Create a footer for the document.
 
 Left hand side:
 
-    Open Rules for Cataloging, release [release number]
+    ORC, release [release number]
     Compiled [Month DD, YYYY]
 
 Right hand side:
 
-    p. [page number]
+    [page number]
 
-Decrease header font size to 9.
+Decrease header font size to 9 and change font to Noto Sans.
 
 Select the "different first page" option so that the header only appears from p. 2 on.
 
@@ -131,7 +131,7 @@ NOTE: in Preface, convert "Editor" etc. to "Heading 3"
 
 NOTE: you can customize your keyboard shortcuts in Word to make assigning Style Heading 1 faster; File - Options - Customize Ribbon - Keyboard Shortcuts: Customize - Categories: Styles - Commands: Heading 1.
 
-# Lists
+# Lists [do we need?]
 
 Unordered lists that need checking:
 
@@ -201,17 +201,15 @@ Edit smallcaps [Word shortcut keys: ctrl + shift + K], using development deploym
     0.4.24.1
     1.25.352.1
 
-# Table of Contents
+# Table of Contents [adjusted]
 
-Once all other edits are completed, insert a Table of Contents immediately before the Preface.
+Once all other edits are completed, insert a Table of Contents immediately before About.
 
-Add "Table of Contents", formatted as Header 1.
+Insert page break to create a new page. Add a line break at the top of the page.
 
-In Word, you can automatically generate a ToC. Select References/Table of Contents/Custom table of contents. "Show levels: 1" will have it show Heading 1 entries, which is the Element-level.
+In Word, you can automatically generate a ToC. Select References/Table of Contents/Custom table of contents. Select "Show levels: 2" to show Heading 1 & 2 entries.
 
-After it generates, you'll need to insert a page break between the ToC and the Preface.
-
-Then update the ToC page numbers. Select References/Update Table/Update page numbers only.
+Add "Table of Contents", formatted as Header 1, at the top.
 
 # Uploading and posting
 
