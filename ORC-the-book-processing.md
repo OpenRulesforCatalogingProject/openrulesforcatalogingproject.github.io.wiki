@@ -72,4 +72,4 @@ Before running the fifth cell, update the list of files so it matches the curren
 
 # What do I do next?
 
-See [ORC the book post processing](https://github.com/rbms-bsc/DCRMR/wiki/ORC-the-book-post-processing) for next steps.
+See [ORC the book post processing](https://github.com/OpenRulesforCatalogingProject/openrulesforcatalogingproject.github.io/wiki/ORC-the-book-post-processingg) for next steps.
