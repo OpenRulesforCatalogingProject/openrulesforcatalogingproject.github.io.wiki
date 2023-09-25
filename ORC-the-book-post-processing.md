@@ -2,9 +2,9 @@ In the process of being adapted from [DCRMR the book post processing](https://gi
 
 # Preparation
 
-Save a copy of _composed.docx, renaming it, e.g., "ORC edition 2022_2_0_0.docx". (It doesn’t matter what you name it; the goal is to have an unmodified copy in case you need it because something went sideways during post-processing.) [keep]
+Save a copy of _composed.docx, renaming it, e.g., "ORC edition 2022_2_0_0.docx". (It doesn’t matter what you name it; the goal is to have an unmodified copy in case you need it because something went sideways during post-processing.)
 
-Select all (ctl+a) and change font to Noto Sans. [added]
+Select all (ctl+a) and change font to Noto Sans.
 
 Modify the following styles in Word:
 
@@ -21,7 +21,7 @@ Modify the following styles in Word:
                 Spacing: Before 0 pt; After 12 pt
                 Line spacing: 0
                 Don’t add space between paragraphs of the same style
-    Heading 1 [adjusted]
+    Heading 1
         Format
             Font
                 Font: Noto Sans
@@ -34,7 +34,7 @@ Modify the following styles in Word:
                 Spacing: Before 0 pt; After 12 pt
                 Line spacing: single
                 Don’t add space between paragraphs of the same style
-    Heading 2 & 3: change Heading 3 first, then check the prefatory material for any Heading 2 text and change to Heading 3 [added]
+    Heading 2 & 3: change Heading 3 first, then check the prefatory material for any Heading 2 text and change to Heading 3
         Format
             Font
                 Font: Noto Sans
@@ -48,15 +48,15 @@ Modify the following styles in Word:
                 Line spacing: single
                 Don’t add space between paragraphs of the same style
 
-# Title and cover
+# Cover
 
-Insert cover. If you're using GitHub Desktop, you can find it in [tbd].
-
-Add title, "Open Rules for Cataloging", before the cover. Format Style as Title.
+Insert cover. If you're using GitHub Desktop, you can find it in /assets/pictures/ORCBookCover.jpg. Add title as alternate text.
 
 You may need to shrink the cover so that it fits on the same page as the title.
 
-# Footer [adjusted]
+On the next page at the bottom, type "Cover by Jeff Edmunds."
+
+# Footer
 
 Create a footer for the document.
 
@@ -73,11 +73,11 @@ Decrease header font size to 9 and change font to Noto Sans.
 
 Select the "different first page" option so that the header only appears from p. 2 on.
 
-# Prefatory material [added] 
+# Prefatory material 
 
-Put Vision and Scope pages on the same page.
+Combine Vision and Scope pages on one page.
 
-# Delete
+# Delete [still being modified]
 
 Can use global find/replace:
 {: .no_toc }
@@ -97,7 +97,7 @@ Contents list on About page. [added]
 
 Delete hyperlinks -- select all text (ctrl+A) then hit Ctrl+Shift+F9 [do we need?--so far all hyperlinks are external and should be kept]
 
-# Examples [added]
+# Examples
 
 Highlight example text. 
       Font: Noto Serif
@@ -119,7 +119,7 @@ Appendix J - bold heading row. Add borders to edge of table and between rows (ou
 
 Appendix K - bold heading rows. Add borders to edge of table and between rows.
 
-# Formatting
+# Formatting [still being modified]
 
 Reformatting the style allows the navigation bar and table of contents to work correctly.
 
@@ -176,7 +176,7 @@ For reference, a full list of unordered lists in the text: Acknowledgments
     9.4.25.1
     Appendix A.A1
 
-# Images
+# Images [still being modified]
 
 Recommend copying folders and files from ORC/assets to same folder as ORC the book. It makes inserting images at, e.g., 6.215.44.2, easier if they're already local.
 
@@ -188,7 +188,7 @@ Delete lines that imported at the top of each page
 
 Delete navigation arrows that imported at the of each .md file. You may need to delete extra spaces if deleting the navigation arrows resulted in a completely blank page.
 
-# Formatting tweaks
+# Formatting tweaks [do we need this?]
 
 Edit superscripts [Word shortcut keys: ctrl + shift + +], using development deployment as guide, at:
 
@@ -201,7 +201,7 @@ Edit smallcaps [Word shortcut keys: ctrl + shift + K], using development deploym
     0.4.24.1
     1.25.352.1
 
-# Table of Contents [adjusted]
+# Table of Contents
 
 Once all other edits are completed, insert a Table of Contents immediately before About.
 
@@ -211,7 +211,7 @@ In Word, you can automatically generate a ToC. Select References/Table of Conten
 
 Add "Table of Contents", formatted as Header 1, at the top.
 
-# Uploading and posting
+# Uploading and posting [still being modified]
 
 Export the file as a PDF. The filename should be, e.g., "Open Rules for Cataloging release 2022_2_0_0.pdf", with the release number included in the file name.
 
