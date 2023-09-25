@@ -50,11 +50,13 @@ Modify the following styles in Word:
 
 # Cover
 
-Insert cover. If you're using GitHub Desktop, you can find it in /assets/pictures/ORCBookCover.jpg. Add title as alternate text.
+Add two blank pages to the beginning of the document.
 
-You may need to shrink the cover so that it fits on the same page as the title.
+On the first page, insert cover. If you're using GitHub Desktop, you can find it in /assets/pictures/ORCBookCover.jpg. Add title as alternate text.
 
-On the next page at the bottom, type "Cover by Jeff Edmunds."
+Adjust the size of the image to fit the page, and use "top and bottom" text wrapping.
+
+On the next page at the top, put "Cover art by Jeff Edmunds, ©2023".
 
 # Footer
 
