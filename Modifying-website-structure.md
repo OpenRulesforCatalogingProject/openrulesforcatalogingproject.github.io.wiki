@@ -38,7 +38,7 @@ File:
 _pages/About/Vision.md
 * Contacts only the language for the Vision statement
 
-# To Add Pages:
+# To Add Pages
 Choose the folder for the heading on the nav bar where you want the link to appear
 Copy an existing .md file or create a new one in the appropriate folder.
 Example:
@@ -59,7 +59,7 @@ Example:
 # Navigation
 * Folder: _data
 * File: _data/navigation.yml
-* Edit this file to change the links across the top or on the side navigation bar
+* Edit this file to change the links on the side navigation bar
 
 # Splash Page
 * Folder: _layouts
