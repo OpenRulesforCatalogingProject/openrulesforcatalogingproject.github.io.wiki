@@ -59,7 +59,7 @@ Example:
 # Navigation
 * Folder: _data
 * File: _data/navigation.yml
-* Edit this file to change the links on the side navigation bar
+* Edit this file to change the links on the masthead and side navigation bar
 
 # Splash Page
 * Folder: _layouts
