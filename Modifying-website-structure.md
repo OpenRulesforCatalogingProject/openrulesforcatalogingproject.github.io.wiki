@@ -42,19 +42,19 @@ _pages/About/Vision.md
 Choose the folder for the heading on the nav bar where you want the link to appear
 Copy an existing .md file or create a new one in the appropriate folder.
 Example:
-* Add a new “Core Committee Members” page
-(See this file for example of top level info (About/Core_Members.md)
+* Add a new “Committee Members” page
+(See this file for example of top level info (About/Committees.md)
 * In the About folder, add a new .md file
 > * Content can say “Content coming soon”
 > * Identify the permalink path name
-> * We want this one to display on the website under ORC/about/Core/
+> * We want this one to display on the website under ORC/about/Committees/
 > * Add a link to the new page directly to the parent page (About)
 * Open the about.md file
 > * Add the new link to this page to generate a new heading
 * Add the new page to the Navigation Bar
 > * Open the navigation file found at _data/navigation.yml 
 > * Add a child entry under the “About” section
-> * See the newly added “Core Committee Members” for example
+> * See the newly added “Committee Members” for example
 
 # Navigation
 * Folder: _data
