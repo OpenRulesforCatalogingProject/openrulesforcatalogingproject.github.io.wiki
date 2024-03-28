@@ -5,7 +5,7 @@ Please see our [website](https://openrulesforcatalogingproject.github.io/ORC/abo
 # Stages for reviewing rules
 
 1. ORC Rules Committee review (5-6 weeks)
-   - Rules creator(s) completes editing of a section of rules in spreadsheet, asks member of Tech Committee to convert to a document, and invites other members of the subcommittee to review
+   - Rules creator(s) completes editing of a section of rules in spreadsheet, asks member of Tech Committee to convert to a document, and invites other members of the committee to review
    - Members have 1-2 meeting cycles (i.e. 3-4 weeks) to review and comment
    - At the second meeting, the rules creator(s) may respond and/or ask questions
    - Changes are finalized by the next meeting
@@ -23,4 +23,4 @@ Please see our [website](https://openrulesforcatalogingproject.github.io/ORC/abo
    - The ORC community will be notified after step 3 is complete and will have 2-3 months to comment
    - The Rules Committee has 2 meeting cycles to respond and/or ask questions. If necessary, specific commentators may be invited to a Rules Committee meeting or a separate meeting may be set up
    - The Rules Committee has an additional two weeks to finalize any changes
-5. Rules will be published. A feedback mechanism will be provided 
+5. Rules will be published. A feedback mechanism has been provided 
