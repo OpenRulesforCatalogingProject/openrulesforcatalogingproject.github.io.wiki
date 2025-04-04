@@ -18,7 +18,7 @@ Use *italics* to emphasize text
 
 # Examples
 
-    >Example:  
+    >**Examples:**  
     >  
     >Example text1
     >  
