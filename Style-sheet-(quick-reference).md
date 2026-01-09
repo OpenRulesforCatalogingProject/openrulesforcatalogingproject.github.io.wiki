@@ -10,7 +10,7 @@ Lorem ipsum text from lipsum.com.
 
 Always capitalize element names, including those modified for clarity (e.g., given in plural instead of singular).
 
->Lorem ipsum dolor sit amet, Content type.
+     Lorem ipsum dolor sit amet, Content type.
 
 # Emphasized text
 
@@ -45,43 +45,43 @@ Use *italics* to emphasize text
 
 Follow  (in parentheses) with {:target="_blank"}
 
-><u>Term and Code List for RDA Content Types</u>{:target="_blank"}
+     <u>Term and Code List for RDA Content Types</u>{:target="_blank"}
 
 # Links (internal)
 
->Lorem ipsum dolor sit amet <u>Element name</u> consectetur adipiscing elit (see <u>X.X.X.X</u>).
+     Lorem ipsum dolor sit amet <u>Element name</u> consectetur adipiscing elit (see <u>X.X.X.X</u>).
 
->Suspendisse ac iaculis nisi (see <u>Element name</u>, <u>X.X.X.X</u>).
+     Suspendisse ac iaculis nisi (see <u>Element name</u>, <u>X.X.X.X</u>).
 
->See <u>Element name</u> (<u>X.X.X.X</u>) quis ex nec arcu tempus tincidunt.
+     See <u>Element name</u> (<u>X.X.X.X</u>) quis ex nec arcu tempus tincidunt.
 
 # Lists
 
->Etiam non ipsum vel erat:
->* Element 1
->* Element 2
->* Element 3
+     Etiam non ipsum vel erat:
+     * Element 1
+     * Element 2
+     * Element 3
 
->Aenean gravida dolor urna:
->* controlled term 1
->* controlled term 2
->* controlled term 3
+     Aenean gravida dolor urna:
+     * controlled term 1
+     * controlled term 2
+     * controlled term 3
 
->Mauris pellentesque ante vel vestibulum:
->1. Instruction 1
->2. Instruction 2
->3. Instruction 3
+     Mauris pellentesque ante vel vestibulum:
+     1. Instruction 1
+     2. Instruction 2
+     3. Instruction 3
 
 # Optional rules
 
->Optionally, phasellus porttitor libero consectetur faucibus dapibus. Integer in elit.
+     Optionally, phasellus porttitor libero consectetur faucibus dapibus. Integer in elit.
 
->Optional omission: phasellus porttitor libero consectetur faucibus dapibus. Integer in elit.
+     Optional omission: phasellus porttitor libero consectetur faucibus dapibus. Integer in elit.
 
 # Related elements
 
->Related element. See:
+     Related element. See:
 
->* Element name, brief definition or explanation
->* Element name, brief definition or explanation
->* Element name, brief definition or explanation
+     * Element name, brief definition or explanation
+     * Element name, brief definition or explanation
+     * Element name, brief definition or explanation
