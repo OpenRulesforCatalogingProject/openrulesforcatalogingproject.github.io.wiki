@@ -18,9 +18,11 @@ Use *italics* to emphasize text
 
 # Examples
 
-    >**Examples:**  
+    >**EXAMPLES**  
     >  
     >Example text1
+    >  
+    >**_Example type_**
     >  
     >Example text2 line1
     >Example text2 line2
