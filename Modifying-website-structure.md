@@ -32,11 +32,11 @@ _pages/about.md
 
 File:
 _pages/About/Scope.md
-* Contacts only the language for the Scope statement
+* Contains only the language for the Scope statement
 
 File:
 _pages/About/Vision.md
-* Contacts only the language for the Vision statement
+* Contains only the language for the Vision statement
 
 # To Add Pages
 Choose the folder for the heading on the nav bar where you want the link to appear
