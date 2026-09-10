@@ -32,7 +32,8 @@ This should create an `output.md` file, with the contents converted to Markdown.
 ```
 * Add a link at the end of each rule to return to contents:
 ```
+<br>
+
 [Return to Contents](#contents)
 ```
 * To add a blank line within the main text, use \<br>
-* Indents for subrules: code with CSS (draft: not yet tested).
